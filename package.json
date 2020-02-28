@@ -1,0 +1,22 @@
+{
+  "name": "@idirdev/envgen",
+  "version": "1.0.0",
+  "description": "Generate .env files from templates with random secure values",
+  "main": "src/index.js",
+  "author": "idirdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idirdev/envgen.git"
+  },
+  "keywords": [],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "bin": {
+    "envgen": "bin/cli.js"
+  }
+}
