@@ -18,5 +18,9 @@
   },
   "bin": {
     "envgen": "bin/cli.js"
+  },
+  "homepage": "https://github.com/idirdev/envgen",
+  "bugs": {
+    "url": "https://github.com/idirdev/envgen/issues"
   }
 }
